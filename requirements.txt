@@ -1,0 +1,12 @@
+trafilatura
+beautifulsoup4
+lxml
+requests
+pandas
+numpy
+tqdm
+scikit-learn
+nltk
+Sastrawi
+matplotlib
+gradio
