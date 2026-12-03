@@ -1,0 +1,8 @@
+Keterangan,Jumlah
+Dokumen hasil crawling (korpus mentah),1000
+"Dibuang: halaman non-artikel (arsip, beranda, dll.)",0
+Dibuang: terlalu pendek (< 100 kata) setelah template dibuang,2
+Duplikat persis (hash MD5),0
+Pasangan near-duplicate (cosine > 0.95),0
+Dibuang: duplikat total (hash + near-duplicate),0
+Dokumen unik akhir (korpus bersih),998
