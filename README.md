@@ -6,10 +6,10 @@ UAS Praktikum Penelusuran Informasi
 
 | No | Nama | NIM |
 |---|---|---|
-| 1 | [Nayla Nabila Syahel] | [2408107010005] |
-| 2 | [Rahmatul Uliya] | [2408107010012] |
-| 3 | [Azira Kania] | [2408107010025] |
-| 4 | [Ulfa Khairina] | [2408107010013] |
+| 1 | Nayla Nabila Syahel | 2408107010005 |
+| 2 | Rahmatul Uliya | 2408107010012 |
+| 3 | Azira Kania | 2408107010025 |
+| 4 | Ulfa Khairina | 2408107010013 |
 
 ## Deskripsi Project
 
